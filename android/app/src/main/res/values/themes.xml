@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme (fullscreen handled cleanly via WindowInsetsControllerCompat) -->
+    <style name="Theme.ETS2MMI" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+        <item name="android:statusBarColor">@color/window_background</item>
+        <item name="android:navigationBarColor">@color/window_background</item>
+    </style>
+
+    <!-- Splash Screen theme for Android 12+ and backward-compatible core-splashscreen -->
+    <style name="Theme.ETS2MMI.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/window_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.ETS2MMI</item>
+    </style>
+</resources>

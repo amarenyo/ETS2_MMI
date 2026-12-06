@@ -1,0 +1,43 @@
+# Visual Studio / MSBuild artifacts
+.vs/
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.lastbuildstate
+*.log
+*.iobj
+*.ipdb
+*.recipe
+*.user
+*.suo
+*.dll
+*.exe
+*.exp
+*.lib
+!plugin/lib/minhook.x64.lib
+
+x64/
+Release/
+Debug/
+plugin/x64/
+plugin/ETS2_MMI_Plugin/
+telemetry/x64/
+telemetry/ETS2_MMI.*/
+telemetry/ETS2_MMI_Telemetry/
+server/x64/
+server/ETS2_MMI_Server/
+
+# Android / Gradle artifacts
+android/.gradle/
+android/.kotlin/
+android/**/build/
+android/local.properties
+*.apk
+*.aab
+
+# Local packaging & temporary directories
+dev/
+release/
+scratch/
+*.zip
